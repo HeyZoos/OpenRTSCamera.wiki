@@ -9,3 +9,5 @@
 3. Add `@CameraBounds` to the `Actor Tags` of this instance
 
 ![image](https://user-images.githubusercontent.com/9408481/167170778-d2c50c54-a153-4677-afeb-519b22b98a6b.png)
+
+The `AC_RTSCamera` component will now detect the camera bounds on spawn and restrict its position to within the volume.
