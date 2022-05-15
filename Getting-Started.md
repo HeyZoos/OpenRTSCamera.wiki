@@ -1,4 +1,6 @@
-1.
+1. In `Edit > Project Settings > Input > Default Classes` ensure that your input classes are using the Enhanced Input plugin classes.
+
+![image](https://user-images.githubusercontent.com/9408481/168480294-048b94a3-d3d4-48da-9f70-e2b3fe206e80.png)
 
 2. Create a new blueprint subclassing `BP_OpenRTSCamera`
 
