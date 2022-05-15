@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/168480294-048b94a3-d3d4-48da-9f70-e2b3fe206e80.png)
 
-2. Create a new blueprint subclassing `BP_OpenRTSCamera`
+2. Create a new blueprint subclassing `BP_OpenRTSCamera`.
 
 ![image](https://user-images.githubusercontent.com/9408481/167229695-50670968-3492-4aef-9167-1fb015ca0b26.png)
 
@@ -10,7 +10,7 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/167229756-4991d756-6306-4f11-a956-e37448bd56c9.png)
 
-4. Set the default game mode in your project settings
+4. Set the default game mode in your project settings.
 
 ![image](https://user-images.githubusercontent.com/9408481/167230261-e09073d0-1934-4c8d-8edd-cfbcd27fed07.png)
 
