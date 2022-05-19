@@ -1,6 +1,6 @@
 # Following an actor
 
-You can get an instance of `BP_OpenRTSCamera` or its subclasses to follow an actor by adding an `AC_FollowMe` component to the actor. This can be defined in the blueprint:
+You can get an instance of `BP_OpenRTSCamera` or its subclasses to follow an actor by adding an `AC_RTSCameraFollowMe` component to the actor. This can be defined in the blueprint:
 
 ![image](https://user-images.githubusercontent.com/9408481/167226216-da013f8c-9da4-4cb7-a16b-f62b092cf333.png)
 
