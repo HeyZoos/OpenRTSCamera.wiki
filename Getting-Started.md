@@ -1,10 +1,14 @@
 # Getting Started Fast
 
-1. Simply set the `World Settings > GameMode Override` to `BP_OpenRTSGameMode`, this will set the default player pawn to be the RTS Camera
+1. In `Edit > Project Settings > Input > Default Classes` ensure that your input classes are using the Enhanced Input plugin classes.
+
+![image](https://user-images.githubusercontent.com/9408481/168480294-048b94a3-d3d4-48da-9f70-e2b3fe206e80.png)
+
+2. Simply set the `World Settings > GameMode Override` to `BP_OpenRTSGameMode`, this will set the default player pawn to be the RTS Camera
 
 ![image](https://user-images.githubusercontent.com/9408481/172019451-dbc92678-3c80-475a-997e-4d5b5c5a2fa9.png)
 
-2. Drag in a `BP_CameraBoundsVolume` to your scene
+3. Drag in a `BP_CameraBoundsVolume` to your scene
 
 ![image](https://user-images.githubusercontent.com/9408481/172019469-1275612d-50c2-4b2b-ab90-1520ad4e5149.png)
 
