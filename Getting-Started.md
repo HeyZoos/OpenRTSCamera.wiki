@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/168480294-048b94a3-d3d4-48da-9f70-e2b3fe206e80.png)
 
-2. Simply set the `World Settings > GameMode Override` to `BP_OpenRTSGameMode`, this will set the default player pawn to be the RTS Camera
+2. Simply set the current level's `World Settings > GameMode Override` to `BP_OpenRTSGameMode`, this will set the default player pawn to be the RTS Camera
 
 ![image](https://user-images.githubusercontent.com/9408481/172019451-dbc92678-3c80-475a-997e-4d5b5c5a2fa9.png)
 
