@@ -1,4 +1,4 @@
-1. Simply drag and scale a instance of the `BP_CameraBoundsVolume` into the scene
+1. Simply drag and scale an instance of the `BP_CameraBoundsVolume` into the scene
 
 ![image](https://user-images.githubusercontent.com/9408481/172017053-3e7ae3f9-568a-4a05-9da9-2f7465c0b7cd.png)
 
