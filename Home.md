@@ -9,6 +9,6 @@
 - Ground Height Adaptation
 - Edge Scrolling
 - [Follow Target](https://github.com/HeyZoos/OpenRTSCamera/wiki/Follow-Camera)
-- Mouse + Keyboard Controls
-- Gamepad Controls
+- [Mouse + Keyboard Controls](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls)
+- [Gamepad Controls](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls)
 - [Camera Bounds](https://github.com/HeyZoos/OpenRTSCamera/wiki/Camera-Bounds)
