@@ -8,9 +8,9 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/172019451-dbc92678-3c80-475a-997e-4d5b5c5a2fa9.png)
 
-3. Drag in a `BP_CameraBoundsVolume` to your scene
+3. Drag in a `RTSCameraBoundsVolume` to your scene
 
-![image](https://user-images.githubusercontent.com/9408481/172019469-1275612d-50c2-4b2b-ab90-1520ad4e5149.png)
+![image](https://user-images.githubusercontent.com/9408481/172726861-ba27ecb0-faa6-4404-8618-c2069c7751e0.png)
 
 # Getting Started Normally
 
