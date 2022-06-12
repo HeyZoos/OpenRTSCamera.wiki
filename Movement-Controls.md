@@ -1,6 +1,6 @@
 # Input Mappings
 
-All of the movement control mappings are declared in the `IMC_OpenRTSCameraInputs` file in the plugin folder. If you can't see this file, you probably need to enable viewing plugin content in the `Content Browser > Settings` menu. 
+All of the movement control mappings are declared in the `OpenRTSCameraInputs` file in the plugin folder. If you can't see this file, you probably need to enable viewing plugin content in the `Content Browser > Settings` menu. 
 
 ![image](https://user-images.githubusercontent.com/9408481/168482091-2e36b875-92f5-4323-bdc6-59cb1c268f4d.png)
 
