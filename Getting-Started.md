@@ -4,12 +4,22 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/168480294-048b94a3-d3d4-48da-9f70-e2b3fe206e80.png)
 
-2. Create a new blueprint subclassing `BP_RTSCamera` and drag it into your scene.
+2. Click `Add` in the `Content Browser`
 
-![image](https://user-images.githubusercontent.com/9408481/167229695-50670968-3492-4aef-9167-1fb015ca0b26.png)
+![image](https://user-images.githubusercontent.com/9408481/173247182-324f8220-c64f-4653-bdb8-766612bf70ee.png)
 
-3. Drag in a `RTSCameraBoundsVolume` to your scene
+3. Create a new `BlueprintClass`
+
+![image](https://user-images.githubusercontent.com/9408481/173247193-c2cf4779-93ce-4c6d-a35a-d50fa0558145.png)
+
+4. Search for and choose `BP_RTSCamera`
+
+![image](https://user-images.githubusercontent.com/9408481/173247222-6d48de35-66ca-4220-86b8-a6ed87964b92.png)
+
+5. Drag it into your scene
+
+6. Drag in a `RTSCameraBoundsVolume` to your scene
 
 ![image](https://user-images.githubusercontent.com/9408481/172726861-ba27ecb0-faa6-4404-8618-c2069c7751e0.png)
 
-4. If you want to customize the inputs [read this](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls#using-a-custom-mapping)
+6. If you want to customize the inputs [read this](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls#using-a-custom-mapping)
