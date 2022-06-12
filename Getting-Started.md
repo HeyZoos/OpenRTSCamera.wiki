@@ -28,4 +28,4 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/172726861-ba27ecb0-faa6-4404-8618-c2069c7751e0.png)
 
-6. If you want to customize the inputs [read this](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls#using-a-custom-mapping)
+6. (Optional) [Customize the inputs](https://github.com/HeyZoos/OpenRTSCamera/wiki/Movement-Controls#using-a-custom-mapping)
