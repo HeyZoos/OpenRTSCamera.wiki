@@ -18,7 +18,13 @@
 
 5. Drag it into your scene
 
-6. Drag in a `RTSCameraBoundsVolume` to your scene
+![image](https://user-images.githubusercontent.com/9408481/173247265-f795f3d3-ae4b-41ac-ad43-87d58f0176ba.png)
+
+6. Click on the `Place Actors Panel`
+
+![image](https://user-images.githubusercontent.com/9408481/173247336-5fb35eca-8dad-448e-9377-8ebbbf783719.png)
+
+6. Search for and drag in a `RTSCameraBoundsVolume` to your scene
 
 ![image](https://user-images.githubusercontent.com/9408481/172726861-ba27ecb0-faa6-4404-8618-c2069c7751e0.png)
 
