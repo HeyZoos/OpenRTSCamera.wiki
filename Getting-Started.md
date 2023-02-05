@@ -18,9 +18,9 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/173247265-f795f3d3-ae4b-41ac-ad43-87d58f0176ba.png)
 
-6. Take over the view target
+6. (Optional) You may need to take over the view target, this is usually necessary in scenes where there are other competing cameras. Be aware that the `Set Active Camera` method makes use of a `Player Controller` instance that is not present on dedicated servers.
 
-![image](https://user-images.githubusercontent.com/9408481/216799282-5b4a94d8-f77a-4851-a0c7-31a80275176e.png)
+![image](https://user-images.githubusercontent.com/9408481/216800394-140f16e9-5296-4f7e-beaf-6dd4eedad2f5.png)
 
 7. Click on the `Place Actors Panel`
 
