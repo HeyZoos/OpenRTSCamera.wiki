@@ -22,6 +22,10 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/216800394-140f16e9-5296-4f7e-beaf-6dd4eedad2f5.png)
 
+If the RTS Camera is still competing with other cameras and camera managers, you can also try setting `Auto Manage Active Camera Target` in the `Player Controller` instance to false.
+
+![image](https://user-images.githubusercontent.com/9408481/216800567-7287a1e7-e9c6-4ab5-9e1f-ef724ab1b340.png)
+
 7. Click on the `Place Actors Panel`
 
 ![image](https://user-images.githubusercontent.com/9408481/173247336-5fb35eca-8dad-448e-9377-8ebbbf783719.png)
