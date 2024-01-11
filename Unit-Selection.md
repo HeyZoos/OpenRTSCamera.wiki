@@ -44,7 +44,7 @@ This component provides access to an array of `Selected Actors` which you can us
 
 ![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/c254fe2e-6bdd-43dd-a11a-2da72f2d47d3)
 
-10. Set the decal to be not visible
+10. Set the default visibility of the decal to be `false`.
 
 ![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/3a02616a-3fd1-4d1e-941c-26b924ef39b5)
 
