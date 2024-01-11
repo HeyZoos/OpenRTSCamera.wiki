@@ -17,15 +17,6 @@ I'm not sure what causes this issue. The only thing I've found that works for me
 
 6. When closing the editor, **save all the assets**.
 
-7. To restore the original name, you need to fix up the redirectors, first you need to filter for them:
-
-![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/c2c95af4-bb5b-4f6c-9824-ed7135b9c173)
-
-8. Then right-click them and select `Fix Up`, you will then be able to rename the duplicate back to the original
-
-![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/b1c11135-feca-4522-89af-4ddb0695e6b5)
-
-
 If this doesn't work there's also variety of things to try, this seems to be a known issue with the live-coding in particular:
 
 - [UE5 Blueprint reset and requires code compile](https://www.reddit.com/r/unrealengine/comments/uagkhc/ue5_blueprint_reset_and_requires_code_compile/?utm_source=share&utm_medium=web2x&context=3)
