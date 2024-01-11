@@ -18,7 +18,7 @@
 
 ![image](https://user-images.githubusercontent.com/9408481/173247265-f795f3d3-ae4b-41ac-ad43-87d58f0176ba.png)
 
-6. Take over the view target in the `Begin Play` event of your camera class. Be aware that the `Set Active Camera` method makes use of a `Player Controller` instance that is not present on dedicated servers.
+6. Take over the view target in the `Begin Play` event of your camera class. Be aware that the `Set Active Camera` method makes use of a `Player Controller` instance that is not present on dedicated servers. You may need to also track down and disable other competing cameras. I don't know of a graceful way of dealing with this yet. 😞
 
 ![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/ed167081-8216-4a45-b8d5-4c198065efff)
 
