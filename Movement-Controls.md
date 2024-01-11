@@ -14,6 +14,6 @@ If you want to use your own bindings, you can create a new `InputMappingContext`
 
 ![image](https://user-images.githubusercontent.com/9408481/168482348-89f90f3f-8316-48d7-b12e-6bce5692342d.png)
 
-Make sure to take note of what kind of data the input actions expect, you can check by looking `Value Type` for each of the `Input Actions` in the plugin's `Inputs` folder.
+Make sure to take note of what kind of data the input actions expect, you can check by looking at the `Value Type` for each of the `Input Actions` in the plugin's `Inputs` folder.
 
 ![image](https://user-images.githubusercontent.com/9408481/168482368-30a36028-cb40-485f-8d42-43f2abb943fc.png)
