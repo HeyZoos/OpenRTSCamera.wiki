@@ -40,7 +40,7 @@ This component provides access to an array of `Selected Actors` which you can us
 
 ![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/07d47101-62b6-478a-8dde-df5e20352ceb)
 
-9. I've included an example material to use `M_UnitSelection` for convenience.
+9. I've included an example material `M_UnitSelection` for convenience.
 
 ![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/c254fe2e-6bdd-43dd-a11a-2da72f2d47d3)
 
