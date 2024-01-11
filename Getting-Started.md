@@ -20,7 +20,7 @@
 
 6. (Optional) You may need to take over the view target, this is usually necessary in scenes where there are other competing cameras. Be aware that the `Set Active Camera` method makes use of a `Player Controller` instance that is not present on dedicated servers.
 
-![image](https://user-images.githubusercontent.com/9408481/216800394-140f16e9-5296-4f7e-beaf-6dd4eedad2f5.png)
+![image](https://github.com/HeyZoos/OpenRTSCamera/assets/9408481/d7c42f1a-b7e0-4808-bd1d-2ad9078d4b5b)
 
 If the RTS Camera is still competing with other cameras and camera managers, you can also try setting `Auto Manage Active Camera Target` in the `Player Controller` instance to false.
 
